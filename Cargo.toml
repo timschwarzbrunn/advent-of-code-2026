@@ -1,0 +1,16 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+color-eyre = "0.6.5"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+debug = true
+
+[profile.dev.package.backtrace]
+opt-level = 3
